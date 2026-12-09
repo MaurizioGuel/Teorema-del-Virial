@@ -1,0 +1,4 @@
+cluster,dist_sun_pc,dist_sun_err_pc,R_G_pc,R_G_err_pc,V_mag,V_mag_err,mass_Msun,ML_ratio,ML_ratio_err,r_h_pc,mf_slope,mf_slope_err,source
+FSR 1735,9080,530,3250,220,14.38,0.11,100000,2.0,0.5,2.69,-0.03,0.31,Baumgardt Globular Cluster Catalog
+Laevens 3,61800,1700,58800,1600,16.10,0.20,2700,1.80,,9.85,-0.39,,Baumgardt Globular Cluster Catalog
+NGC 1904 (M 79),13080,180,19090,160,7.94,0.04,180000,1.8,0.1,4.33,-1.38,0.23,Baumgardt Globular Cluster Catalog
